@@ -37,7 +37,7 @@ The separate **`Forever-Compendium-Preview.html`** delivery is a portable snapsh
 | Farming / gold | Measurement checklist, three source-listed areas, functional auction scenario calculator | No live market feed, income promises or verified farming routes |
 | Community | Save/reload/clear a local draft; download JSON for manual sharing | No shared guild discoveries yet, no form backend |
 | Sources | Practical registry, confidence labels, snapshot age warning and source health | Only the selected item API has an automated adapter |
-| Delivery | Static build, tests, weekly updater workflow, CI, Pages config and headers | Remote workflows and hosting have not been activated |
+| Delivery | Static build, tests, weekly updater workflow, CI, Pages config and headers | GitHub workflows configured; Cloudflare sign-in and publishing still pending |
 
 Starter items: Peacebloom **2447**, Linen Cloth **2589**, Wool Cloth **2592**, Copper Ore **2770**, Heavy Leather **4234**, Small Egg **6889**, Light Feather **17056**. Exact-name API matches identify them as observed in **Forever**, with names agreed by at least three installs. The current observation feed does not supply a client build for these names: `build: null` is intentional. Confidence applies separately to names and each retained loot row.
 
@@ -45,7 +45,7 @@ See [docs/verification.md](docs/verification.md) for verification dates, primary
 
 ## Put it on GitHub and Cloudflare Pages
 
-No external account, repository, webhook or deployment was created by this build. These steps require you to choose accounts and authorize their connection.
+The public source repository is now [GooshKnob/forever-compendium](https://github.com/GooshKnob/forever-compendium), created December 6, 2026 at the owner's request. GitHub build checks have passed. The first live source check read five items successfully and received HTTP 429 for two remaining reads; the seed data was retained and source health is labelled partial. Cloudflare sign-in and publishing remain pending; no Discord webhook is configured. The steps below document the full setup for reference.
 
 1. Create a **public GitHub repository** you control, using `main` as its default branch. Public repositories get free standard hosted Actions runners. Upload this project as the repository root, including `.github/`, `.gitignore`, and all source files. Keep `dist/`, `work/`, credentials, raw downloads and logs out of Git. A normal Git workflow honors the included ignore file.
 2. In GitHub **Settings → Actions → General**, enable workflows. For the updater to commit small validated changes, allow its `GITHUB_TOKEN` **read and write contents** permission. No personal access token is needed. A protected `main` branch may reject bot writes; either allow this particular updater through your branch rules or keep manual updates / use a review PR process instead. The starter never force-pushes.

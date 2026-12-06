@@ -2,6 +2,8 @@
 
 A dependency-free static starter for a community playing **official World of Warcraft: Forever**. GitHub stores source and small curated snapshots; GitHub Actions can refresh a permitted sample; Cloudflare Pages serves static files. Search, filtering, calculations and local drafts run in the browser. No AI, database service, paid API, or always-on personal PC is required after hosting is configured.
 
+**Live website:** https://forever-compendium.pages.dev/ · **Source:** https://github.com/GooshKnob/forever-compendium
+
 ## Open the local preview
 
 You need **Node.js 22 or later**. No package installation is necessary.
@@ -37,7 +39,7 @@ The separate **`Forever-Compendium-Preview.html`** delivery is a portable snapsh
 | Farming / gold | Measurement checklist, three source-listed areas, functional auction scenario calculator | No live market feed, income promises or verified farming routes |
 | Community | Save/reload/clear a local draft; download JSON for manual sharing | No shared guild discoveries yet, no form backend |
 | Sources | Practical registry, confidence labels, snapshot age warning and source health | Only the selected item API has an automated adapter |
-| Delivery | Static build, tests, weekly updater workflow, CI, Pages config and headers | GitHub workflows configured; Cloudflare sign-in and publishing still pending |
+| Delivery | Static build, tests, weekly updater workflow, CI, Pages config and headers | Published on Cloudflare Pages; GitHub automatic deployments and weekly source checks configured |
 
 Starter items: Peacebloom **2447**, Linen Cloth **2589**, Wool Cloth **2592**, Copper Ore **2770**, Heavy Leather **4234**, Small Egg **6889**, Light Feather **17056**. Exact-name API matches identify them as observed in **Forever**, with names agreed by at least three installs. The current observation feed does not supply a client build for these names: `build: null` is intentional. Confidence applies separately to names and each retained loot row.
 
@@ -45,14 +47,14 @@ See [docs/verification.md](docs/verification.md) for verification dates, primary
 
 ## Put it on GitHub and Cloudflare Pages
 
-The public source repository is now [GooshKnob/forever-compendium](https://github.com/GooshKnob/forever-compendium), created December 6, 2026 at the owner's request. GitHub build checks have passed. The first live source check read five items successfully and received HTTP 429 for two remaining reads; the seed data was retained and source health is labelled partial. Cloudflare sign-in and publishing remain pending; no Discord webhook is configured. The steps below document the full setup for reference.
+The public source repository is [GooshKnob/forever-compendium](https://github.com/GooshKnob/forever-compendium), created December 6, 2026 at the owner's request. GitHub build checks passed, and [Forever Compendium](https://forever-compendium.pages.dev/) was successfully published on Cloudflare Pages the same day. Automatic deployments from `main` are enabled. The first live source check read five items successfully and received HTTP 429 for two remaining reads; the seed data was retained and source health is labelled partial. No Discord invite or webhook is configured. The steps below document the setup for reference or recreation.
 
 1. Create a **public GitHub repository** you control, using `main` as its default branch. Public repositories get free standard hosted Actions runners. Upload this project as the repository root, including `.github/`, `.gitignore`, and all source files. Keep `dist/`, `work/`, credentials, raw downloads and logs out of Git. A normal Git workflow honors the included ignore file.
 2. In GitHub **Settings → Actions → General**, enable workflows. For the updater to commit small validated changes, allow its `GITHUB_TOKEN` **read and write contents** permission. No personal access token is needed. A protected `main` branch may reject bot writes; either allow this particular updater through your branch rules or keep manual updates / use a review PR process instead. The starter never force-pushes.
 3. In Cloudflare’s dashboard, open **Workers & Pages → Create application → continue to Cloudflare Pages → Import an existing Git repository**. Authorize access to this repository. Choose the Free plan and `main` as the production branch.
 4. Build settings: **Framework preset: None**, **Build command: `node scripts/build.mjs`**, **Build output directory: `dist`**, **Root directory: repository root**. Set build environment variable **`NODE_VERSION=22`**. No API keys or account IDs belong in source. `wrangler.jsonc` declares the static output directory; rename its project name if your chosen Pages name differs.
 5. Save and deploy. Cloudflare supplies a `pages.dev` address; a purchased domain is optional. Copy that address into Discord. Future pushes, including bot data commits, are handled by the configured Cloudflare Git integration. **The CI workflow itself does not deploy.** Cloudflare’s build reruns validation before publishing. If a build fails, inspect its logs and keep the previous successful deployment.
-6. Run **Actions → Weekly permitted data check → Run workflow** once and check its logs, source status and Cloudflare deployment. The GitHub-hosted runner’s source access and Cloudflare account setup have not been tested in this local delivery.
+6. Review **Actions → Weekly permitted data check** and the source status. A hosted check was already run on December 6, 2026 and observed provider throttling on two reads; avoid immediate retries while rate-limited. Cloudflare setup, the production deployment, public item lookup, calculator and mobile layout have been verified. For a new installation, run this workflow once after setup.
 
 Cloudflare’s current guide recommends Workers Builds for new Git-connected apps, but still documents Pages Git integration. This project follows the requested **Pages** architecture with no Functions, R2, KV, D1 or other usage-billed backend. [Official Pages setup guide](https://developers.cloudflare.com/pages/get-started/git-integration/).
 
@@ -74,7 +76,7 @@ Discovery drafts remain in `localStorage` on the visitor’s device, with no tel
 
 ## Scheduled updates and failure retention
 
-`.github/workflows/update-data.yml` is ready for **Mondays at 09:23 UTC** (04:23 New York standard time; 05:23 daylight time). It runs on `main`, with an eight-minute job limit and one updater at a time. This is a supplied repository workflow, not a scheduled task already created in your account.
+`.github/workflows/update-data.yml` is configured on the GitHub default branch for **Mondays at 09:23 UTC** (04:23 New York standard time; 05:23 daylight time). It runs on `main`, with an eight-minute job limit and one updater at a time. It runs in GitHub's hosted environment, not on the owner's PC. Normal schedule delay, provider limits and the inactivity policy below still apply.
 
 The adapter in `scripts/update.mjs`:
 

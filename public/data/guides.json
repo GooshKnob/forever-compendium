@@ -1,0 +1,188 @@
+{
+  "records": [
+    {
+      "id": "first-session",
+      "title": "Your first evening in Azeroth",
+      "name": "Your first evening in Azeroth",
+      "category": "Beginner",
+      "summary": "A short checklist for finding your footing, without racing to the level cap.",
+      "steps": [
+        "Select World of Warcraft: Forever in the official launcher. Check Blizzard’s access information if you are unsure which game version you have.",
+        "Read your first quest and inspect rewards before accepting or selling equipment. Keep the item name and ID when asking the guild for help.",
+        "Pick one small goal for the session: finish a local quest chain, meet a friend, or explore a nearby road. Keep a little bag space for unexpected finds.",
+        "Before logging out, write down where you stopped and what you want to do next."
+      ],
+      "version": "Forever · editorial",
+      "confidence": "Editorial advice",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "editorial",
+        "blizzard-forever"
+      ]
+    },
+    {
+      "id": "bag-decisions",
+      "title": "Keep it, sell it, or check first?",
+      "name": "Keep it, sell it, or check first?",
+      "category": "Beginner",
+      "summary": "A decision checklist for unfamiliar loot. Unknown usefulness deserves a second look.",
+      "steps": [
+        "Check whether your current quest log, profession window or equipment needs the item. If it has an immediate use, keep only what you need.",
+        "Look up the exact name or item ID. An item confirmed to exist is not automatically confirmed as a recipe ingredient or future quest requirement.",
+        "Compare the in-game vendor offer with recent listings in your own market. Asking prices are not completed sales.",
+        "For a possible future use, ask for the quest or recipe and a current Forever screenshot. There is no verified future-use list in this starter."
+      ],
+      "version": "Forever · editorial",
+      "confidence": "Editorial advice",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "editorial"
+      ]
+    },
+    {
+      "id": "solo",
+      "title": "Solo: build a comfortable loop",
+      "name": "Solo: build a comfortable loop",
+      "category": "Leveling",
+      "summary": "Group nearby objectives into a session you can finish at your own pace.",
+      "steps": [
+        "Choose a local quest hub you can reach safely. Read the quest levels and objectives in your current client.",
+        "Group objectives by location, then plan a return to turn in quests and manage bags. Leave room to change plans if enemies or travel feel too difficult.",
+        "Record start and end experience plus elapsed time if efficiency matters to you. Compare your own sessions before adopting somebody else’s route."
+      ],
+      "version": "Forever · editorial",
+      "confidence": "Editorial advice",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "editorial"
+      ],
+      "playstyle": "Solo",
+      "tags": [
+        "leveling",
+        "solo",
+        "zones"
+      ]
+    },
+    {
+      "id": "group",
+      "title": "With friends: make one shared plan",
+      "name": "With friends: make one shared plan",
+      "category": "Leveling",
+      "summary": "Spend less of your session waiting for everyone to catch up.",
+      "steps": [
+        "Agree on a meeting point, shared objective and stopping time. Check that everyone has the relevant quest before leaving.",
+        "For a dungeon, verify the current entrance, requirements and roles together. This starter does not publish verified dungeon level ranges.",
+        "Note which objectives completed for each person. Save a short catch-up list for the next session."
+      ],
+      "version": "Forever · editorial",
+      "confidence": "Editorial advice",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "editorial"
+      ],
+      "playstyle": "Group",
+      "tags": [
+        "leveling",
+        "dungeons",
+        "group"
+      ]
+    },
+    {
+      "id": "explorer",
+      "title": "Explorer: follow a question",
+      "name": "Explorer: follow a question",
+      "category": "Leveling",
+      "summary": "Turn an interesting place into a useful field note for the community.",
+      "steps": [
+        "Pick a question: where does this path lead, where did this material appear, or which NPC starts this quest?",
+        "Record your game version, build, date, ruleset, level and location. Distinguish an observation from your explanation of it.",
+        "Share a screenshot and steps another player can repeat. One visit does not establish a spawn timer or drop rate."
+      ],
+      "version": "Forever · editorial",
+      "confidence": "Editorial advice",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "editorial"
+      ],
+      "playstyle": "Explorer",
+      "tags": [
+        "exploration",
+        "zones",
+        "discovery"
+      ]
+    },
+    {
+      "id": "professions-first",
+      "title": "Choose a profession with a purpose",
+      "name": "Choose a profession with a purpose",
+      "category": "Professions",
+      "summary": "Start with what you enjoy doing and what your character actually needs.",
+      "steps": [
+        "Browse the profession directory and inspect the trainer and profession windows in your current Forever client.",
+        "Choose a modest target: one useful craft or a short gathering session. Check the exact recipe before saving a large quantity of materials.",
+        "Track purchase cost, materials used and what you actually sell. A leveling recipe list from another game version may not match Forever."
+      ],
+      "version": "Forever · editorial",
+      "confidence": "Editorial advice",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "editorial",
+        "everloot-professions"
+      ]
+    },
+    {
+      "id": "farm-log",
+      "title": "Test a farm before committing",
+      "name": "Test a farm before committing",
+      "category": "Farming",
+      "summary": "Measure a short session before calling a location profitable.",
+      "steps": [
+        "Choose a spot suitable for your character. Record minutes spent, starting money, consumable costs and everything looted.",
+        "Separate raw coin, vendor receipts and items still waiting to sell. Unsold inventory has uncertain value.",
+        "Repeat under similar conditions. Travel, competition and repairs all change the result. No gold-per-hour claim is verified here."
+      ],
+      "version": "Forever · editorial",
+      "confidence": "Editorial advice",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "editorial"
+      ]
+    },
+    {
+      "id": "market",
+      "title": "Price items in your own market",
+      "name": "Price items in your own market",
+      "category": "Gold",
+      "summary": "Use local observations rather than a universal price promise.",
+      "steps": [
+        "Check the same item, quantity and quality on your own auction house. Record the market, ruleset, faction and time with each observation.",
+        "Use the calculator with your chosen price, actual fees and your estimated chance of selling. It is a scenario, not a price feed.",
+        "After a sale or expiry, record the outcome. Listings alone cannot tell you what buyers will pay."
+      ],
+      "version": "Forever · editorial",
+      "confidence": "Editorial advice",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "editorial"
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Share a discovery others can check",
+      "name": "Share a discovery others can check",
+      "category": "Community",
+      "summary": "Useful discoveries start with reproducible evidence.",
+      "steps": [
+        "Include the item, quest or NPC ID, build, date, location and steps. Omit account details and private chat from screenshots.",
+        "Say what you observed and how often. Mark speculation separately, and link the original evidence.",
+        "A maintainer reviews submissions before adding them to the shared dataset. Local drafts on this site are never automatically published."
+      ],
+      "version": "Forever · editorial",
+      "confidence": "Editorial advice",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "editorial"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "records": [
+    {
+      "id": 1429,
+      "name": "Elwynn Forest",
+      "category": "Eastern Kingdoms",
+      "summary": "Zone reference. Consult the current quest log for suitable objectives; this starter has no verified Forever level range or step-by-step route.",
+      "url": "https://everloot.app/database/zones/1429-elwynn-forest",
+      "levelRange": null,
+      "version": "Forever · directory",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-zones"
+      ]
+    },
+    {
+      "id": 1411,
+      "name": "Durotar",
+      "category": "Kalimdor",
+      "summary": "Zone reference. Consult the current quest log for suitable objectives; this starter has no verified Forever level range or step-by-step route.",
+      "url": "https://everloot.app/database/zones/1411-durotar",
+      "levelRange": null,
+      "version": "Forever · directory",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-zones"
+      ]
+    },
+    {
+      "id": 1413,
+      "name": "The Barrens",
+      "category": "Kalimdor",
+      "summary": "Zone reference. Consult the current quest log for suitable objectives; this starter has no verified Forever level range or step-by-step route.",
+      "url": "https://everloot.app/database/zones/1413-the-barrens",
+      "levelRange": null,
+      "version": "Forever · directory",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-zones"
+      ]
+    },
+    {
+      "id": 1418,
+      "name": "Badlands",
+      "category": "Eastern Kingdoms",
+      "summary": "Zone reference. Consult the current quest log for suitable objectives; this starter has no verified Forever level range or step-by-step route.",
+      "url": "https://everloot.app/database/zones/1418-badlands",
+      "levelRange": null,
+      "version": "Forever · directory",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-zones"
+      ]
+    },
+    {
+      "id": 1443,
+      "name": "Desolace",
+      "category": "Kalimdor",
+      "summary": "Zone reference. Consult the current quest log for suitable objectives; this starter has no verified Forever level range or step-by-step route.",
+      "url": "https://everloot.app/database/zones/1443-desolace",
+      "levelRange": null,
+      "version": "Forever · directory",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-zones"
+      ]
+    },
+    {
+      "id": 1446,
+      "name": "Tanaris",
+      "category": "Kalimdor",
+      "summary": "Zone reference. Consult the current quest log for suitable objectives; this starter has no verified Forever level range or step-by-step route.",
+      "url": "https://everloot.app/database/zones/1446-tanaris",
+      "levelRange": null,
+      "version": "Forever · directory",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-zones"
+      ]
+    }
+  ]
+}

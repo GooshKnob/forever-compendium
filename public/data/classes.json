@@ -1,0 +1,121 @@
+{
+  "records": [
+    {
+      "id": "warrior",
+      "name": "Warrior",
+      "category": "Class",
+      "summary": "Browse the source’s current class references. Builds, rotations and balance recommendations have not been reviewed for this starter.",
+      "url": "https://everloot.app/classes/warrior",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-classes"
+      ]
+    },
+    {
+      "id": "paladin",
+      "name": "Paladin",
+      "category": "Class",
+      "summary": "Browse the source’s current class references. Builds, rotations and balance recommendations have not been reviewed for this starter.",
+      "url": "https://everloot.app/classes/paladin",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-classes"
+      ]
+    },
+    {
+      "id": "hunter",
+      "name": "Hunter",
+      "category": "Class",
+      "summary": "Browse the source’s current class references. Builds, rotations and balance recommendations have not been reviewed for this starter.",
+      "url": "https://everloot.app/classes/hunter",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-classes"
+      ]
+    },
+    {
+      "id": "rogue",
+      "name": "Rogue",
+      "category": "Class",
+      "summary": "Browse the source’s current class references. Builds, rotations and balance recommendations have not been reviewed for this starter.",
+      "url": "https://everloot.app/classes/rogue",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-classes"
+      ]
+    },
+    {
+      "id": "priest",
+      "name": "Priest",
+      "category": "Class",
+      "summary": "Browse the source’s current class references. Builds, rotations and balance recommendations have not been reviewed for this starter.",
+      "url": "https://everloot.app/classes/priest",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-classes"
+      ]
+    },
+    {
+      "id": "shaman",
+      "name": "Shaman",
+      "category": "Class",
+      "summary": "Browse the source’s current class references. Builds, rotations and balance recommendations have not been reviewed for this starter.",
+      "url": "https://everloot.app/classes/shaman",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-classes"
+      ]
+    },
+    {
+      "id": "mage",
+      "name": "Mage",
+      "category": "Class",
+      "summary": "Browse the source’s current class references. Builds, rotations and balance recommendations have not been reviewed for this starter.",
+      "url": "https://everloot.app/classes/mage",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-classes"
+      ]
+    },
+    {
+      "id": "warlock",
+      "name": "Warlock",
+      "category": "Class",
+      "summary": "Browse the source’s current class references. Builds, rotations and balance recommendations have not been reviewed for this starter.",
+      "url": "https://everloot.app/classes/warlock",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-classes"
+      ]
+    },
+    {
+      "id": "druid",
+      "name": "Druid",
+      "category": "Class",
+      "summary": "Browse the source’s current class references. Builds, rotations and balance recommendations have not been reviewed for this starter.",
+      "url": "https://everloot.app/classes/druid",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-classes"
+      ]
+    }
+  ]
+}

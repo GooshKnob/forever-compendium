@@ -1,0 +1,115 @@
+{
+  "checkedAt": "2026-12-05",
+  "sources": [
+    {
+      "id": "blizzard-forever",
+      "name": "Blizzard · official Forever announcement",
+      "url": "https://news.blizzard.com/en-us/article/24301508/purchase-world-of-warcraft-forever-upgrades-and-begin-your-next-journey-in-azeroth",
+      "type": "Official",
+      "mode": "Manual reference",
+      "enabled": false,
+      "rights": "Copyright Blizzard Entertainment. Link and short factual summary only; no bulk text or artwork copied.",
+      "scope": "Official game name and subscription access",
+      "checkedAt": "2026-12-05",
+      "confidence": "Primary source"
+    },
+    {
+      "id": "everloot-items",
+      "name": "Everloot · player observations",
+      "url": "https://everloot.app/docs/api/tools",
+      "licenceUrl": "https://everloot.app/docs/licence",
+      "type": "Community data",
+      "mode": "Bounded API import",
+      "enabled": true,
+      "adapter": "everloot-exact-items-v1",
+      "scope": "Exact-name Forever item matches and up to three corroborated drop rows per item",
+      "rights": "Observed player data: CC BY-SA 4.0, Everloot contributors. Normalized subset; no code, icons or tooltip text imported.",
+      "checkedAt": "2026-12-05",
+      "confidence": "Field-level evidence",
+      "maxRequests": 14,
+      "timeoutMs": 12000,
+      "maxResponseBytes": 1000000,
+      "names": [
+        "Linen Cloth",
+        "Copper Ore",
+        "Peacebloom",
+        "Wool Cloth",
+        "Heavy Leather",
+        "Light Feather",
+        "Small Egg"
+      ]
+    },
+    {
+      "id": "everloot-zones",
+      "name": "Everloot · zone directory",
+      "url": "https://everloot.app/database/zones",
+      "type": "Community reference",
+      "mode": "Manual reference",
+      "enabled": false,
+      "rights": "CC BY-SA 4.0 for Everloot text; game-file facts remain Blizzard data, unconfirmed. Directory links only.",
+      "scope": "Zone names and source links; no verified leveling ranges",
+      "checkedAt": "2026-12-05",
+      "confidence": "Directory only"
+    },
+    {
+      "id": "everloot-classes",
+      "name": "Everloot · class directory",
+      "url": "https://everloot.app/classes",
+      "type": "Community reference",
+      "mode": "Manual reference",
+      "enabled": false,
+      "rights": "CC BY-SA 4.0 for Everloot text; talent labels from game files are unconfirmed. Links and class names only.",
+      "scope": "Nine class names; no imported builds or balance rankings",
+      "checkedAt": "2026-12-05",
+      "confidence": "Directory only"
+    },
+    {
+      "id": "everloot-professions",
+      "name": "Everloot · profession directory",
+      "url": "https://everloot.app/tools/professions",
+      "type": "Community reference",
+      "mode": "Manual reference",
+      "enabled": false,
+      "rights": "CC BY-SA 4.0 for Everloot text. Recipes from game files remain unconfirmed; no recipe dataset imported.",
+      "scope": "Twelve profession names and links",
+      "checkedAt": "2026-12-05",
+      "confidence": "Directory only"
+    },
+    {
+      "id": "everloot-farming",
+      "name": "Everloot · farming evidence",
+      "url": "https://everloot.app/tools/farming-routes",
+      "type": "Community reference",
+      "mode": "Manual reference",
+      "enabled": false,
+      "rights": "CC BY-SA 4.0. Short factual directory summary, no promised income or rates.",
+      "scope": "Badlands, Desolace and Tanaris listed as areas with player loot reports; not ranked gold routes",
+      "checkedAt": "2026-12-05",
+      "confidence": "Community observations"
+    },
+    {
+      "id": "editorial",
+      "name": "Forever Compendium · editorial field notes",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "type": "Editorial",
+      "mode": "Human review",
+      "enabled": false,
+      "rights": "Original starter editorial text released under CC BY-SA 4.0. General planning advice, not verified game mechanics.",
+      "scope": "Beginner checklists, playstyle planning and conditional item decisions",
+      "checkedAt": "2026-12-05",
+      "confidence": "Editorial advice"
+    },
+    {
+      "id": "blizzard-api",
+      "name": "Blizzard developer portal · evaluation only",
+      "url": "https://develop.battle.net/",
+      "type": "Potential source",
+      "mode": "Disabled",
+      "enabled": false,
+      "rights": "No Forever endpoint, credential requirement or redistribution scope has been established for this starter. No API claims made.",
+      "scope": "Future evaluation only",
+      "checkedAt": "2026-12-05",
+      "confidence": "Not integrated"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "records": [
+    {
+      "id": "alchemy",
+      "name": "Alchemy",
+      "category": "Crafting",
+      "summary": "Check current trainers, materials and evidence at the source. Recipe totals, skill thresholds and leveling costs are not imported.",
+      "url": "https://everloot.app/tools/professions/alchemy",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-professions"
+      ]
+    },
+    {
+      "id": "blacksmithing",
+      "name": "Blacksmithing",
+      "category": "Crafting",
+      "summary": "Check current trainers, materials and evidence at the source. Recipe totals, skill thresholds and leveling costs are not imported.",
+      "url": "https://everloot.app/tools/professions/blacksmithing",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-professions"
+      ]
+    },
+    {
+      "id": "enchanting",
+      "name": "Enchanting",
+      "category": "Crafting",
+      "summary": "Check current trainers, materials and evidence at the source. Recipe totals, skill thresholds and leveling costs are not imported.",
+      "url": "https://everloot.app/tools/professions/enchanting",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-professions"
+      ]
+    },
+    {
+      "id": "engineering",
+      "name": "Engineering",
+      "category": "Crafting",
+      "summary": "Check current trainers, materials and evidence at the source. Recipe totals, skill thresholds and leveling costs are not imported.",
+      "url": "https://everloot.app/tools/professions/engineering",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-professions"
+      ]
+    },
+    {
+      "id": "herbalism",
+      "name": "Herbalism",
+      "category": "Gathering",
+      "summary": "Check current trainers, materials and evidence at the source. Recipe totals, skill thresholds and leveling costs are not imported.",
+      "url": "https://everloot.app/tools/professions/herbalism",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-professions"
+      ]
+    },
+    {
+      "id": "leatherworking",
+      "name": "Leatherworking",
+      "category": "Crafting",
+      "summary": "Check current trainers, materials and evidence at the source. Recipe totals, skill thresholds and leveling costs are not imported.",
+      "url": "https://everloot.app/tools/professions/leatherworking",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-professions"
+      ]
+    },
+    {
+      "id": "mining",
+      "name": "Mining",
+      "category": "Gathering",
+      "summary": "Check current trainers, materials and evidence at the source. Recipe totals, skill thresholds and leveling costs are not imported.",
+      "url": "https://everloot.app/tools/professions/mining",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-professions"
+      ]
+    },
+    {
+      "id": "skinning",
+      "name": "Skinning",
+      "category": "Gathering",
+      "summary": "Check current trainers, materials and evidence at the source. Recipe totals, skill thresholds and leveling costs are not imported.",
+      "url": "https://everloot.app/tools/professions/skinning",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-professions"
+      ]
+    },
+    {
+      "id": "tailoring",
+      "name": "Tailoring",
+      "category": "Crafting",
+      "summary": "Check current trainers, materials and evidence at the source. Recipe totals, skill thresholds and leveling costs are not imported.",
+      "url": "https://everloot.app/tools/professions/tailoring",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-professions"
+      ]
+    },
+    {
+      "id": "cooking",
+      "name": "Cooking",
+      "category": "Crafting",
+      "summary": "Check current trainers, materials and evidence at the source. Recipe totals, skill thresholds and leveling costs are not imported.",
+      "url": "https://everloot.app/tools/professions/cooking",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-professions"
+      ]
+    },
+    {
+      "id": "first-aid",
+      "name": "First Aid",
+      "category": "Crafting",
+      "summary": "Check current trainers, materials and evidence at the source. Recipe totals, skill thresholds and leveling costs are not imported.",
+      "url": "https://everloot.app/tools/professions/first-aid",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-professions"
+      ]
+    },
+    {
+      "id": "fishing",
+      "name": "Fishing",
+      "category": "Gathering",
+      "summary": "Check current trainers, materials and evidence at the source. Recipe totals, skill thresholds and leveling costs are not imported.",
+      "url": "https://everloot.app/tools/professions/fishing",
+      "version": "Forever",
+      "confidence": "Directory only",
+      "checkedAt": "2026-12-05",
+      "sourceIds": [
+        "everloot-professions"
+      ]
+    }
+  ]
+}

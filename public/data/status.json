@@ -1,7 +1,7 @@
 {
   "sourceId": "everloot-items",
-  "state": "ok",
-  "lastAttempt": "2026-12-06T04:30:06.108Z",
-  "message": "Seven exact-name Forever matches and item detail samples read successfully. General corpus endpoint returned a browser challenge; it is not used by this adapter.",
+  "state": "partial",
+  "lastAttempt": "2026-12-06T05:30:37.497Z",
+  "message": "The first GitHub-hosted check read 5 items successfully. Two remaining item reads received HTTP 429 (rate limited); all last valid records were retained. Recorded from Actions run 47613400502. No immediate source retries were attempted.",
   "snapshotNote": "Check dates change when facts or health state change. Consult Actions logs for unchanged successful runs."
 }

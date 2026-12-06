@@ -1,0 +1,45 @@
+name: Weekly permitted data check
+on:
+  schedule:
+    - cron: '23 9 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: forever-data-update
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Read bounded source sample
+        id: update
+        continue-on-error: true
+        run: npm run update
+      - run: npm test
+      - run: npm run build
+      - name: Commit changed facts or health transitions
+        run: |
+          if ! git diff --quiet -- public/data; then
+            git config user.name "Forever Compendium updater"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/data
+            git commit -m "data: refresh bounded Forever observations and source health"
+            git push origin HEAD:main
+          fi
+      - name: Optional Discord weekly summary
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: npm run summary
+      - name: Expose source failures in Actions
+        if: steps.update.outcome == 'failure'
+        run: |
+          echo "One or more reads failed. Last valid item records retained; inspect the update log and published source status."
+          exit 1

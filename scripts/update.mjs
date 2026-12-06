@@ -28,11 +28,11 @@ export async function update({root=ROOT,fetcher=fetch,now=new Date().toISOString
  const publicDir=path.join(root,'public');await validate(publicDir);
  const registry=await readJson(path.join(publicDir,'data/sources.json'));const source=registry.sources.find(s=>s.id==='everloot-items');assert(source?.enabled&&source.adapter==='everloot-exact-items-v1','Adapter disabled');
  const index=await readJson(path.join(publicDir,'data/items/index.json'));const pending=new Map();let requests=0,failed=0,changed=0,checked=0;const errors=[];
- for(const shard of index.shards){const data=await readJson(path.join(publicDir,shard.path));const records=[];for(const old of data.records){
+ for(const shard of index.shards){const data=await readJson(path.join(publicDir,shard.path));const changedBefore=changed;const records=[];for(const old of data.records){
    if(!source.names.includes(old.name)){records.push(old);continue;}
    try{assert(requests+2<=source.maxRequests,'Request budget exhausted');requests++;const names=await getJson(HOST+'/api/tools/get_by_name?kind=item&name='+encodeURIComponent(old.name),{fetcher,...source});requests++;const details=await getJson(HOST+'/api/tools/item_page?itemId='+old.id,{fetcher,...source});const fresh=normalizeItem(names,details,old,now);checked++;if(sameFacts(old,fresh)){records.push(old);}else{records.push(fresh);changed++;}}
    catch(err){failed++;errors.push(`${old.id}: ${err.message}`);records.push(old);}
-  }pending.set(shard.path,{...data,records});}
+  }if(changed>changedBefore)pending.set(shard.path,{...data,records});}
  const state=failed?(checked?'partial':'failed'):'ok';const previous=await readJson(path.join(publicDir,'data/status.json'));
  const message=failed?`${failed} item checks failed; their last valid records were retained. ${checked} checks succeeded. See Actions logs for details.`:`All ${checked} configured item checks succeeded. No prices, recipe uses or build numbers inferred.`;
  const status=state!==previous.state||changed?{...previous,state,lastAttempt:now,message}:previous;

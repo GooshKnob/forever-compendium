@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": 2447,
+      "name": "Peacebloom",
+      "category": "Material",
+      "version": "Forever",
+      "build": null,
+      "confidence": "Name agreed by 3+ installs",
+      "dataAsOf": "2026-12-06T04:10:53.106Z",
+      "checkedAt": "2026-12-06T04:30:06.102Z",
+      "sourceIds": [
+        "everloot-items"
+      ],
+      "sourceUrl": "https://everloot.app/database/items/2447-peacebloom",
+      "licence": "CC-BY-SA-4.0",
+      "attribution": "Data from Everloot contributors",
+      "marketPrice": null,
+      "vendorPrice": null,
+      "decision": "Check first",
+      "advice": "Keep what your current quest, equipment or recipe needs. Compare local prices before selling the rest. No verified future-use recommendation is available.",
+      "futureUse": "Unknown · no verified future quest or recipe imported",
+      "drops": [
+        {
+          "sourceObjectId": 1618,
+          "source": "Object 1618 Peacebloom",
+          "kills": 39,
+          "drops": 39,
+          "rate": 1,
+          "reporters": 7
+        },
+        {
+          "sourceNpcId": 13142,
+          "source": "NPC 13142",
+          "kills": 6,
+          "drops": 1,
+          "rate": 0.16666666666666666,
+          "reporters": 3
+        }
+      ],
+      "dropDataAsOf": "2026-12-06T04:10:53.106Z"
+    },
+    {
+      "id": 2589,
+      "name": "Linen Cloth",
+      "category": "Material",
+      "version": "Forever",
+      "build": null,
+      "confidence": "Name agreed by 3+ installs",
+      "dataAsOf": "2026-12-06T04:10:53.106Z",
+      "checkedAt": "2026-12-06T04:30:06.099Z",
+      "sourceIds": [
+        "everloot-items"
+      ],
+      "sourceUrl": "https://everloot.app/database/items/2589-linen-cloth",
+      "licence": "CC-BY-SA-4.0",
+      "attribution": "Data from Everloot contributors",
+      "marketPrice": null,
+      "vendorPrice": null,
+      "decision": "Check first",
+      "advice": "Keep what your current quest, equipment or recipe needs. Compare local prices before selling the rest. No verified future-use recommendation is available.",
+      "futureUse": "Unknown · no verified future quest or recipe imported",
+      "drops": [
+        {
+          "sourceNpcId": 2267,
+          "source": "NPC 2267",
+          "kills": 72,
+          "drops": 8,
+          "rate": 0.1111111111111111,
+          "reporters": 3
+        },
+        {
+          "sourceNpcId": 2268,
+          "source": "NPC 2268",
+          "kills": 68,
+          "drops": 6,
+          "rate": 0.08823529411764706,
+          "reporters": 3
+        },
+        {
+          "sourceNpcId": 2266,
+          "source": "NPC 2266",
+          "kills": 64,
+          "drops": 2,
+          "rate": 0.03125,
+          "reporters": 4
+        }
+      ],
+      "dropDataAsOf": "2026-12-06T04:10:53.106Z"
+    },
+    {
+      "id": 2592,
+      "name": "Wool Cloth",
+      "category": "Material",
+      "version": "Forever",
+      "build": null,
+      "confidence": "Name agreed by 3+ installs",
+      "dataAsOf": "2026-12-06T04:10:53.106Z",
+      "checkedAt": "2026-12-06T04:30:06.104Z",
+      "sourceIds": [
+        "everloot-items"
+      ],
+      "sourceUrl": "https://everloot.app/database/items/2592-wool-cloth",
+      "licence": "CC-BY-SA-4.0",
+      "attribution": "Data from Everloot contributors",
+      "marketPrice": null,
+      "vendorPrice": null,
+      "decision": "Check first",
+      "advice": "Keep what your current quest, equipment or recipe needs. Compare local prices before selling the rest. No verified future-use recommendation is available.",
+      "futureUse": "Unknown · no verified future quest or recipe imported",
+      "drops": [
+        {
+          "sourceNpcId": 2267,
+          "source": "NPC 2267",
+          "kills": 72,
+          "drops": 21,
+          "rate": 0.2916666666666667,
+          "reporters": 3
+        },
+        {
+          "sourceNpcId": 2268,
+          "source": "NPC 2268",
+          "kills": 68,
+          "drops": 10,
+          "rate": 0.14705882352941177,
+          "reporters": 3
+        },
+        {
+          "sourceNpcId": 2266,
+          "source": "NPC 2266",
+          "kills": 64,
+          "drops": 12,
+          "rate": 0.1875,
+          "reporters": 4
+        }
+      ],
+      "dropDataAsOf": "2026-12-06T04:10:53.106Z"
+    },
+    {
+      "id": 2770,
+      "name": "Copper Ore",
+      "category": "Material",
+      "version": "Forever",
+      "build": null,
+      "confidence": "Name agreed by 3+ installs",
+      "dataAsOf": "2026-12-06T04:10:53.106Z",
+      "checkedAt": "2026-12-06T04:30:06.101Z",
+      "sourceIds": [
+        "everloot-items"
+      ],
+      "sourceUrl": "https://everloot.app/database/items/2770-copper-ore",
+      "licence": "CC-BY-SA-4.0",
+      "attribution": "Data from Everloot contributors",
+      "marketPrice": null,
+      "vendorPrice": null,
+      "decision": "Check first",
+      "advice": "Keep what your current quest, equipment or recipe needs. Compare local prices before selling the rest. No verified future-use recommendation is available.",
+      "futureUse": "Unknown · no verified future quest or recipe imported",
+      "drops": [
+        {
+          "sourceObjectId": 1731,
+          "source": "Object 1731 Copper Vein",
+          "kills": 56,
+          "drops": 56,
+          "rate": 1,
+          "reporters": 5
+        },
+        {
+          "sourceObjectId": 2850,
+          "source": "Object 2850 Solid Chest",
+          "kills": 8,
+          "drops": 1,
+          "rate": 0.125,
+          "reporters": 3
+        }
+      ],
+      "dropDataAsOf": "2026-12-06T04:10:53.106Z"
+    },
+    {
+      "id": 4234,
+      "name": "Heavy Leather",
+      "category": "Material",
+      "version": "Forever",
+      "build": null,
+      "confidence": "Name agreed by 3+ installs",
+      "dataAsOf": "2026-12-06T04:10:53.106Z",
+      "checkedAt": "2026-12-06T04:30:06.105Z",
+      "sourceIds": [
+        "everloot-items"
+      ],
+      "sourceUrl": "https://everloot.app/database/items/4234-heavy-leather",
+      "licence": "CC-BY-SA-4.0",
+      "attribution": "Data from Everloot contributors",
+      "marketPrice": null,
+      "vendorPrice": null,
+      "decision": "Check first",
+      "advice": "Keep what your current quest, equipment or recipe needs. Compare local prices before selling the rest. No verified future-use recommendation is available.",
+      "futureUse": "Unknown · no verified future quest or recipe imported",
+      "drops": [
+        {
+          "sourceObjectId": 4149,
+          "source": "Object 4149 Solid Chest",
+          "kills": 24,
+          "drops": 4,
+          "rate": 0.16666666666666666,
+          "reporters": 8
+        },
+        {
+          "sourceNpcId": 686,
+          "source": "NPC 686",
+          "kills": 22,
+          "drops": 1,
+          "rate": 0.045454545454545456,
+          "reporters": 3
+        },
+        {
+          "sourceObjectId": 2857,
+          "source": "Object 2857 Solid Chest",
+          "kills": 15,
+          "drops": 1,
+          "rate": 0.06666666666666667,
+          "reporters": 6
+        }
+      ],
+      "dropDataAsOf": "2026-12-06T04:10:53.106Z"
+    },
+    {
+      "id": 6889,
+      "name": "Small Egg",
+      "category": "Material",
+      "version": "Forever",
+      "build": null,
+      "confidence": "Name agreed by 3+ installs",
+      "dataAsOf": "2026-12-06T04:10:53.106Z",
+      "checkedAt": "2026-12-06T04:30:06.107Z",
+      "sourceIds": [
+        "everloot-items"
+      ],
+      "sourceUrl": "https://everloot.app/database/items/6889-small-egg",
+      "licence": "CC-BY-SA-4.0",
+      "attribution": "Data from Everloot contributors",
+      "marketPrice": null,
+      "vendorPrice": null,
+      "decision": "Check first",
+      "advice": "Keep what your current quest, equipment or recipe needs. Compare local prices before selling the rest. No verified future-use recommendation is available.",
+      "futureUse": "Unknown · no verified future quest or recipe imported",
+      "drops": [
+        {
+          "sourceNpcId": 251661,
+          "source": "NPC 251661",
+          "kills": 24,
+          "drops": 2,
+          "rate": 0.08333333333333333,
+          "reporters": 3
+        },
+        {
+          "sourceNpcId": 199,
+          "source": "NPC 199",
+          "kills": 18,
+          "drops": 10,
+          "rate": 0.5555555555555556,
+          "reporters": 3
+        },
+        {
+          "sourceNpcId": 251291,
+          "source": "NPC 251291",
+          "kills": 12,
+          "drops": 3,
+          "rate": 0.25,
+          "reporters": 3
+        }
+      ],
+      "dropDataAsOf": "2026-12-06T04:10:53.106Z"
+    },
+    {
+      "id": 17056,
+      "name": "Light Feather",
+      "category": "Material",
+      "version": "Forever",
+      "build": null,
+      "confidence": "Name agreed by 3+ installs",
+      "dataAsOf": "2026-12-06T04:10:53.106Z",
+      "checkedAt": "2026-12-06T04:30:06.106Z",
+      "sourceIds": [
+        "everloot-items"
+      ],
+      "sourceUrl": "https://everloot.app/database/items/17056-light-feather",
+      "licence": "CC-BY-SA-4.0",
+      "attribution": "Data from Everloot contributors",
+      "marketPrice": null,
+      "vendorPrice": null,
+      "decision": "Check first",
+      "advice": "Keep what your current quest, equipment or recipe needs. Compare local prices before selling the rest. No verified future-use recommendation is available.",
+      "futureUse": "Unknown · no verified future quest or recipe imported",
+      "drops": [
+        {
+          "sourceNpcId": 4154,
+          "source": "NPC 4154",
+          "kills": 23,
+          "drops": 9,
+          "rate": 0.391304347826087,
+          "reporters": 3
+        },
+        {
+          "sourceNpcId": 199,
+          "source": "NPC 199",
+          "kills": 18,
+          "drops": 4,
+          "rate": 0.2222222222222222,
+          "reporters": 3
+        },
+        {
+          "sourceNpcId": 1109,
+          "source": "NPC 1109",
+          "kills": 6,
+          "drops": 1,
+          "rate": 0.16666666666666666,
+          "reporters": 3
+        }
+      ],
+      "dropDataAsOf": "2026-12-06T04:10:53.106Z"
+    }
+  ]
+}

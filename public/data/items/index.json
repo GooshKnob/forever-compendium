@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "shards": [
+    {
+      "path": "data/items/starter.json",
+      "count": 7,
+      "minId": 2447,
+      "maxId": 17056
+    }
+  ],
+  "coverage": "Seven selected item names, not the full game database."
+}

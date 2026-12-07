@@ -8,8 +8,8 @@
       "version": "Forever",
       "build": null,
       "confidence": "Name agreed by 3+ installs",
-      "dataAsOf": "2026-12-06T04:10:53.106Z",
-      "checkedAt": "2026-12-06T04:30:06.102Z",
+      "dataAsOf": "2026-12-07T09:01:09.878Z",
+      "checkedAt": "2026-12-07T10:42:43.746Z",
       "sourceIds": [
         "everloot-items"
       ],
@@ -31,15 +31,23 @@
           "reporters": 7
         },
         {
+          "sourceNpcId": 12219,
+          "source": "NPC 12219",
+          "kills": 15,
+          "drops": 1,
+          "rate": 0.06666666666666667,
+          "reporters": 3
+        },
+        {
           "sourceNpcId": 13142,
           "source": "NPC 13142",
-          "kills": 6,
+          "kills": 7,
           "drops": 1,
-          "rate": 0.16666666666666666,
+          "rate": 0.14285714285714285,
           "reporters": 3
         }
       ],
-      "dropDataAsOf": "2026-12-06T04:10:53.106Z"
+      "dropDataAsOf": "2026-12-07T09:01:09.878Z"
     },
     {
       "id": 2589,
@@ -144,8 +152,8 @@
       "version": "Forever",
       "build": null,
       "confidence": "Name agreed by 3+ installs",
-      "dataAsOf": "2026-12-06T04:10:53.106Z",
-      "checkedAt": "2026-12-06T04:30:06.101Z",
+      "dataAsOf": "2026-12-07T09:01:09.878Z",
+      "checkedAt": "2026-12-07T10:42:43.746Z",
       "sourceIds": [
         "everloot-items"
       ],
@@ -161,21 +169,21 @@
         {
           "sourceObjectId": 1731,
           "source": "Object 1731 Copper Vein",
-          "kills": 56,
-          "drops": 56,
+          "kills": 57,
+          "drops": 57,
           "rate": 1,
           "reporters": 5
         },
         {
           "sourceObjectId": 2850,
           "source": "Object 2850 Solid Chest",
-          "kills": 8,
+          "kills": 10,
           "drops": 1,
-          "rate": 0.125,
-          "reporters": 3
+          "rate": 0.1,
+          "reporters": 5
         }
       ],
-      "dropDataAsOf": "2026-12-06T04:10:53.106Z"
+      "dropDataAsOf": "2026-12-07T09:01:09.878Z"
     },
     {
       "id": 4234,
@@ -184,8 +192,8 @@
       "version": "Forever",
       "build": null,
       "confidence": "Name agreed by 3+ installs",
-      "dataAsOf": "2026-12-06T04:10:53.106Z",
-      "checkedAt": "2026-12-06T04:30:06.105Z",
+      "dataAsOf": "2026-12-07T09:01:09.878Z",
+      "checkedAt": "2026-12-07T10:42:43.746Z",
       "sourceIds": [
         "everloot-items"
       ],
@@ -217,13 +225,13 @@
         {
           "sourceObjectId": 2857,
           "source": "Object 2857 Solid Chest",
-          "kills": 15,
+          "kills": 16,
           "drops": 1,
-          "rate": 0.06666666666666667,
-          "reporters": 6
+          "rate": 0.0625,
+          "reporters": 7
         }
       ],
-      "dropDataAsOf": "2026-12-06T04:10:53.106Z"
+      "dropDataAsOf": "2026-12-07T09:01:09.878Z"
     },
     {
       "id": 6889,

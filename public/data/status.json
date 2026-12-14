@@ -1,7 +1,7 @@
 {
   "sourceId": "everloot-items",
-  "state": "partial",
-  "lastAttempt": "2026-12-07T10:42:43.746Z",
-  "message": "2 item checks failed; their last valid records were retained. 5 checks succeeded. See Actions logs for details.",
+  "state": "ok",
+  "lastAttempt": "2026-12-14T11:23:53.477Z",
+  "message": "All 7 configured item checks succeeded. No prices, recipe uses or build numbers inferred.",
   "snapshotNote": "Check dates change when facts or health state change. Consult Actions logs for unchanged successful runs."
 }
